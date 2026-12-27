@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CD Studio — Simple Page &amp; Community Reviews</title>
+  <meta
+    name="description"
+    content="A clean, lightweight frontend-only website featuring a product showcase page and an interactive community review section."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2326231e'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='system-ui,sans-serif' font-size='13' font-weight='600' fill='%23fcfaf6'%3ECD%3C/text%3E%3C/svg%3E"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="CD Studio home">
+        <span class="brand-mark" aria-hidden="true">CD</span>
+        <span class="brand-name">Studio</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        id="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <a href="#overview">Overview</a>
+        <a href="#materials">Details</a>
+        <a href="#reviews">Reviews</a>
+        <a class="btn btn-primary btn-sm" href="#write-review">Write a review</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="overview" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Frontend showcase</p>
+          <h1 id="hero-heading">Quiet design, paired with honest reader reviews.</h1>
+          <p class="hero-lead">
+            A calm, fast-loading static webpage built with plain HTML, CSS, and JavaScript.
+            Explore the page layout and share a quick rating below — everything runs directly
+            in your browser with no backend required.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#write-review">Leave a review</a>
+            <a class="btn btn-secondary" href="#reviews">Read feedback</a>
+          </div>
+
+          <dl class="hero-stats" aria-label="Review summary">
+            <div class="stat-item">
+              <dt>Average rating</dt>
+              <dd id="hero-avg-rating">4.8 / 5</dd>
+            </div>
+            <div class="stat-item">
+              <dt>Reviews</dt>
+              <dd id="hero-review-count">4</dd>
+            </div>
+            <div class="stat-item">
+              <dt>Stack</dt>
+              <dd>HTML · CSS · JS</dd>
+            </div>
+          </dl>
+        </div>
+
+        <figure class="hero-media">
+          <img
+            src="assets/hero-showcase.jpg"
+            alt="Sunlit oak desk holding an open textured notebook, brass pen, linen cloth, and matte sage ceramic cup"
+            width="1200"
+            height="900"
+            loading="eager"
+          />
+          <figcaption>Edition 01 — Everyday Desk Notes</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Highlights Band -->
+    <section class="highlights" aria-labelledby="highlights-heading">
+      <div class="container">
+        <div class="section-intro">
+          <p class="eyebrow">What is included</p>
+          <h2 id="highlights-heading">Simple structure, easy to customize.</h2>
+        </div>
+
+        <div class="highlights-grid">
+          <article class="highlight-item">
+            <span class="highlight-index" aria-hidden="true">01</span>
+            <h3>Single-page flow</h3>
+            <p>
+              Clear sections guide visitors from the overview straight into details and
+              community feedback without clutter or distractions.
+            </p>
+          </article>
+
+          <article class="highlight-item">
+            <span class="highlight-index" aria-hidden="true">02</span>
+            <h3>Frontend only</h3>
+            <p>
+              Zero servers, databases, or build steps. Open <code>index.html</code> locally
+              or deploy directly to GitHub Pages or any static host.
+            </p>
+          </article>
+
+          <article class="highlight-item">
+            <span class="highlight-index" aria-hidden="true">03</span>
+            <h3>Interactive reviews</h3>
+            <p>
+              Visitors can pick a star rating, post a short note, filter by score, and mark
+              entries helpful. New reviews persist in local storage.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Detail Split Section -->
+    <section class="details" id="materials" aria-labelledby="details-heading">
+      <div class="container details-grid">
+        <figure class="details-media">
+          <img
+            src="assets/studio-detail.jpg"
+            alt="Overhead view of cream cotton paper swatches, terracotta cloth, olive card, brushed metal ruler, and charcoal pencil on travertine stone"
+            width="1280"
+            height="720"
+            loading="lazy"
+          />
+        </figure>
+
+        <div class="details-copy">
+          <p class="eyebrow">Material &amp; craft</p>
+          <h2 id="details-heading">Thoughtful defaults you can swap in minutes.</h2>
+          <p>
+            Every color, font scale, and spacing token lives at the top of
+            <code>styles.css</code>. Replace the sample imagery, update the copy in
+            <code>index.html</code>, and you have a ready-to-share site for a product,
+            portfolio, or small project.
+          </p>
+
+          <ul class="detail-list">
+            <li>Responsive layout tuned for phones, tablets, and desktops</li>
+            <li>Keyboard-accessible star rating selector and clear focus states</li>
+            <li>Clean, zero-dependency codebase under 3 files plus two photos</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews-section" id="reviews" aria-labelledby="reviews-heading">
+      <div class="container">
+        <div class="section-intro section-intro-split">
+          <div>
+            <p class="eyebrow">Simple reviews</p>
+            <h2 id="reviews-heading">What visitors are saying</h2>
+          </div>
+          <p class="section-note">
+            Reviews added here are saved locally in your browser so you can test the full
+            flow offline or on static hosting.
+          </p>
+        </div>
+
+        <div class="reviews-layout">
+          <!-- Left Column: Summary + Form -->
+          <div class="reviews-sidebar">
+            <div class="summary-panel" aria-label="Rating breakdown">
+              <div class="summary-score">
+                <span class="summary-number" id="avg-rating">4.8</span>
+                <div>
+                  <div class="stars-display" id="avg-stars" aria-hidden="true"></div>
+                  <p class="summary-caption" id="total-reviews-label">Based on 4 reviews</p>
+                </div>
+              </div>
+
+              <div class="distribution" id="rating-distribution" aria-label="Stars distribution">
+                <!-- Populated by JS -->
+              </div>
+            </div>
+
+            <form class="review-form" id="write-review" novalidate>
+              <h3>Write a review</h3>
+              <p class="form-hint">Share a quick thought and choose a rating from 1 to 5 stars.</p>
+
+              <div class="field">
+                <label class="field-label" id="rating-label">Your rating <span aria-hidden="true">*</span></label>
+                <div
+                  class="star-picker"
+                  id="star-picker"
+                  role="radiogroup"
+                  aria-labelledby="rating-label"
+                  aria-required="true"
+                >
+                  <!-- Interactive buttons populated via HTML for instant accessibility -->
+                  <button type="button" class="star-btn" role="radio" aria-checked="false" aria-label="1 star" data-value="1">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.92 5.91 6.53.95-4.72 4.6 1.11 6.5L12 17.38l-5.84 3.08 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/></svg>
+                  </button>
+                  <button type="button" class="star-btn" role="radio" aria-checked="false" aria-label="2 stars" data-value="2">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.92 5.91 6.53.95-4.72 4.6 1.11 6.5L12 17.38l-5.84 3.08 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/></svg>
+                  </button>
+                  <button type="button" class="star-btn" role="radio" aria-checked="false" aria-label="3 stars" data-value="3">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.92 5.91 6.53.95-4.72 4.6 1.11 6.5L12 17.38l-5.84 3.08 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/></svg>
+                  </button>
+                  <button type="button" class="star-btn" role="radio" aria-checked="false" aria-label="4 stars" data-value="4">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.92 5.91 6.53.95-4.72 4.6 1.11 6.5L12 17.38l-5.84 3.08 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/></svg>
+                  </button>
+                  <button type="button" class="star-btn" role="radio" aria-checked="false" aria-label="5 stars" data-value="5">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.92 5.91 6.53.95-4.72 4.6 1.11 6.5L12 17.38l-5.84 3.08 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/></svg>
+                  </button>
+                  <span class="star-picker-text" id="rating-text">Select a score</span>
+                </div>
+                <p class="field-error" id="rating-error" role="alert" hidden></p>
+              </div>
+
+              <div class="field">
+                <label class="field-label" for="reviewer-name">Your name <span aria-hidden="true">*</span></label>
+                <input
+                  id="reviewer-name"
+                  name="name"
+                  type="text"
+                  maxlength="50"
+                  placeholder="e.g. Priya Nair"
+                  autocomplete="name"
+                  required
+                />
+                <p class="field-error" id="name-error" role="alert" hidden></p>
+              </div>
+
+              <div class="field">
+                <label class="field-label" for="review-title">Short title <span class="optional">(optional)</span></label>
+                <input
+                  id="review-title"
+                  name="title"
+                  type="text"
+                  maxlength="70"
+                  placeholder="Summarize your impression"
+                />
+              </div>
+
+              <div class="field">
+                <label class="field-label" for="review-comment">Your review <span aria-hidden="true">*</span></label>
+                <textarea
+                  id="review-comment"
+                  name="comment"
+                  rows="4"
+                  maxlength="500"
+                  placeholder="What did you like, or what could be better?"
+                  required
+                ></textarea>
+                <div class="field-meta">
+                  <p class="field-error" id="comment-error" role="alert" hidden></p>
+                  <span class="char-count" id="char-count">0 / 500</span>
+                </div>
+              </div>
+
+              <button class="btn btn-primary btn-full" id="submit-review-btn" type="submit">
+                Post review
+              </button>
+            </form>
+          </div>
+
+          <!-- Right Column: Filter Bar + Review List -->
+          <div class="reviews-feed">
+            <div class="feed-controls">
+              <div class="filter-group" role="tablist" aria-label="Filter reviews by rating">
+                <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+                <button type="button" class="filter-btn" data-filter="5" role="tab" aria-selected="false">5 stars</button>
+                <button type="button" class="filter-btn" data-filter="4" role="tab" aria-selected="false">4 stars</button>
+                <button type="button" class="filter-btn" data-filter="low" role="tab" aria-selected="false">3 &amp; under</button>
+              </div>
+
+              <div class="sort-wrap">
+                <label class="sr-only" for="sort-reviews">Sort reviews</label>
+                <select id="sort-reviews">
+                  <option value="newest">Newest first</option>
+                  <option value="highest">Highest rated</option>
+                  <option value="lowest">Lowest rated</option>
+                  <option value="helpful">Most helpful</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="review-list" id="review-list" aria-live="polite">
+              <!-- Populated by JS -->
+            </div>
+
+            <div class="feed-footer">
+              <button type="button" class="text-link" id="reset-reviews-btn">
+                Restore sample reviews
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="#top">
+          <span class="brand-mark" aria-hidden="true">CD</span>
+          <span class="brand-name">Studio</span>
+        </a>
+        <p>Lightweight frontend-only showcase with simple browser-stored reviews.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#overview">Overview</a>
+        <a href="#materials">Details</a>
+        <a href="#reviews">Reviews</a>
+      </div>
+
+      <p class="footer-meta">&copy; <span id="footer-year">2026</span> santhanamanikandan/CD</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
