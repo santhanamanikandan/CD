@@ -3,312 +3,437 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CD Studio — Simple Page &amp; Community Reviews</title>
+  <title>G. Madhavan Catering — Marriage &amp; Function Cooking | Dindigul</title>
   <meta
     name="description"
-    content="A clean, lightweight frontend-only website featuring a product showcase page and an interactive community review section."
+    content="Traditional Veg &amp; Non-Veg cooking and full catering service for marriages and family functions in Dindigul by Cooking Master G. Madhavan. Explore menus, photos, food reviews, and service reviews."
   />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&display=swap"
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@500;600&display=swap"
     rel="stylesheet"
   />
   <link
     rel="icon"
     type="image/svg+xml"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2326231e'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='system-ui,sans-serif' font-size='13' font-weight='600' fill='%23fcfaf6'%3ECD%3C/text%3E%3C/svg%3E"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%236f1f29'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='Georgia,serif' font-size='13' font-weight='600' fill='%23fbf7ef'%3EGM%3C/text%3E%3C/svg%3E"
   />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body id="top">
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
+  <!-- Header -->
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="CD Studio home">
-        <span class="brand-mark" aria-hidden="true">CD</span>
-        <span class="brand-name">Studio</span>
+      <a class="brand" href="#top" aria-label="G. Madhavan Catering home">
+        <span class="brand-mark" aria-hidden="true">GM</span>
+        <span class="brand-text">
+          <span class="brand-name" data-i18n="brandName">G. Madhavan</span>
+          <span class="brand-sub" data-i18n="brandSub">Catering · Dindigul</span>
+        </span>
       </a>
 
-      <button
-        class="nav-toggle"
-        id="nav-toggle"
-        type="button"
-        aria-expanded="false"
-        aria-controls="primary-nav"
-        aria-label="Toggle navigation menu"
-      >
-        <span class="nav-toggle-bar"></span>
-        <span class="nav-toggle-bar"></span>
-      </button>
+      <div class="header-right">
+        <button
+          class="lang-toggle"
+          id="lang-toggle"
+          type="button"
+          aria-label="Switch language between English and Tamil"
+        >
+          <span class="lang-opt is-active" data-lang="en">EN</span>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <span class="lang-opt" data-lang="ta">தமிழ்</span>
+        </button>
+
+        <button
+          class="nav-toggle"
+          id="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          aria-label="Toggle navigation menu"
+        >
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+      </div>
 
       <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
-        <a href="#overview">Overview</a>
-        <a href="#materials">Details</a>
-        <a href="#reviews">Reviews</a>
-        <a class="btn btn-primary btn-sm" href="#write-review">Write a review</a>
+        <a href="#menus" data-i18n="navMenus">Menus</a>
+        <a href="#services" data-i18n="navServices">Services</a>
+        <a href="#gallery" data-i18n="navGallery">Gallery</a>
+        <a href="#reviews" data-i18n="navReviews">Reviews</a>
+        <a class="btn btn-primary btn-sm" href="#contact" data-i18n="navBook">Book Event</a>
       </nav>
     </div>
   </header>
 
   <main id="main-content">
     <!-- Hero Section -->
-    <section class="hero" id="overview" aria-labelledby="hero-heading">
+    <section class="hero" aria-labelledby="hero-heading">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow">Frontend showcase</p>
-          <h1 id="hero-heading">Quiet design, paired with honest reader reviews.</h1>
-          <p class="hero-lead">
-            A calm, fast-loading static webpage built with plain HTML, CSS, and JavaScript.
-            Explore the page layout and share a quick rating below — everything runs directly
-            in your browser with no backend required.
+          <p class="blessing-line" id="blessing-line">
+            ஸ்ரீ அய்யனார் துணை &nbsp;|&nbsp; ஸ்ரீ அருள்மிகு பட்டமுடையார் சாஸ்தா துணை
+          </p>
+          <h1 id="hero-heading" data-i18n="heroTitle">
+            Traditional cooking &amp; catering for marriages and functions.
+          </h1>
+          <p class="hero-lead" data-i18n="heroLead">
+            Authentic vegetarian and non-vegetarian feasts prepared fresh by Cooking Master
+            <strong>G. Madhavan</strong> in Dindigul — from morning muhurtham tiffin to
+            grand banana leaf lunches and reception dinners.
           </p>
 
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#write-review">Leave a review</a>
-            <a class="btn btn-secondary" href="#reviews">Read feedback</a>
+            <a class="btn btn-primary" href="#menus" data-i18n="ctaExploreMenus">Explore Menus</a>
+            <a class="btn btn-secondary" href="#reviews" data-i18n="ctaReviews">Food &amp; Service Reviews</a>
           </div>
 
-          <dl class="hero-stats" aria-label="Review summary">
+          <dl class="hero-stats" aria-label="Food and service ratings">
             <div class="stat-item">
-              <dt>Average rating</dt>
-              <dd id="hero-avg-rating">4.8 / 5</dd>
+              <dt data-i18n="statFood">Food Taste</dt>
+              <dd><span id="hero-food-rating">4.8</span> <span class="stat-star" aria-hidden="true">★</span></dd>
             </div>
             <div class="stat-item">
-              <dt>Reviews</dt>
-              <dd id="hero-review-count">4</dd>
+              <dt data-i18n="statService">Catering Service</dt>
+              <dd><span id="hero-service-rating">4.8</span> <span class="stat-star" aria-hidden="true">★</span></dd>
             </div>
             <div class="stat-item">
-              <dt>Stack</dt>
-              <dd>HTML · CSS · JS</dd>
+              <dt data-i18n="statLocation">Serving</dt>
+              <dd data-i18n="statLocationVal">Dindigul &amp; Around</dd>
             </div>
           </dl>
         </div>
 
         <figure class="hero-media">
           <img
-            src="assets/hero-showcase.jpg"
-            alt="Sunlit oak desk holding an open textured notebook, brass pen, linen cloth, and matte sage ceramic cup"
+            src="assets/wedding-feast-hero.jpg"
+            alt="Traditional Tamil Nadu wedding banana leaf feast featuring rice, sambar, rasam, payasam, poriyal, yam roast, appalam, fruit kesari, and buttermilk"
             width="1200"
             height="900"
             loading="eager"
           />
-          <figcaption>Edition 01 — Everyday Desk Notes</figcaption>
+          <figcaption data-i18n="heroCaption">
+            Traditional Banana Leaf Feast · பாரம்பரிய வாழை இலை விருந்து
+          </figcaption>
         </figure>
       </div>
     </section>
 
-    <!-- Highlights Band -->
-    <section class="highlights" aria-labelledby="highlights-heading">
+    <!-- About Master & Services -->
+    <section class="services-section" id="services" aria-labelledby="services-heading">
       <div class="container">
-        <div class="section-intro">
-          <p class="eyebrow">What is included</p>
-          <h2 id="highlights-heading">Simple structure, easy to customize.</h2>
+        <div class="chef-spotlight">
+          <div class="chef-portrait-wrap">
+            <img
+              src="assets/chef-madhavan.jpg"
+              alt="Portrait of G. Madhavan, Cooking Master and Founder"
+              width="408"
+              height="561"
+              loading="lazy"
+            />
+          </div>
+
+          <div class="chef-info">
+            <p class="eyebrow" data-i18n="chefEyebrow">Cooking Master · சமையல் மாஸ்டர்</p>
+            <h2 id="services-heading">G. Madhavan</h2>
+            <p class="chef-bio" data-i18n="chefBio">
+              Dedicated to traditional home-style taste, hygienic kitchen preparation, and
+              courteous banana leaf dining service for your family’s special occasions.
+              Whether it is a wedding, engagement, reception, or housewarming, every meal is
+              planned around your guest count and preferences.
+            </p>
+            <p class="chef-tagline-ta">
+              “உங்கள் இல்ல விசேஷங்களுக்கு சைவம், அசைவம் மற்றும் கேட்டரிங் சர்வீஸ் சிறந்த முறையில் செய்து தரப்படும்”
+            </p>
+
+            <div class="chef-contacts">
+              <a class="btn btn-primary btn-sm" href="tel:9750177379">
+                <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.61 21 3 13.39 3 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1.02l-2.2 2.2z"/></svg>
+                9750177379
+              </a>
+              <a class="btn btn-secondary btn-sm" href="tel:8608231339">
+                <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.61 21 3 13.39 3 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1.02l-2.2 2.2z"/></svg>
+                8608231339
+              </a>
+              <a
+                class="btn btn-leaf btn-sm"
+                href="https://wa.me/919750177379?text=Hello%20G.%20Madhavan%20Catering%2C%20I%20would%20like%20to%20enquire%20about%20catering%20for%20a%20function."
+                target="_blank"
+                rel="noopener noreferrer"
+                data-i18n="btnWhatsapp"
+              >
+                WhatsApp
+              </a>
+            </div>
+          </div>
         </div>
 
-        <div class="highlights-grid">
-          <article class="highlight-item">
-            <span class="highlight-index" aria-hidden="true">01</span>
-            <h3>Single-page flow</h3>
-            <p>
-              Clear sections guide visitors from the overview straight into details and
-              community feedback without clutter or distractions.
+        <div class="service-pillars">
+          <article class="pillar-item">
+            <span class="pillar-num" aria-hidden="true">01</span>
+            <h3 data-i18n="srv1Title">Marriage &amp; Muhurtham</h3>
+            <p data-i18n="srv1Desc">
+              Full wedding meal planning across reception dinner, morning breakfast tiffin, and
+              grand afternoon banana leaf lunch.
             </p>
           </article>
 
-          <article class="highlight-item">
-            <span class="highlight-index" aria-hidden="true">02</span>
-            <h3>Frontend only</h3>
-            <p>
-              Zero servers, databases, or build steps. Open <code>index.html</code> locally
-              or deploy directly to GitHub Pages or any static host.
+          <article class="pillar-item">
+            <span class="pillar-num" aria-hidden="true">02</span>
+            <h3 data-i18n="srv2Title">Veg &amp; Non-Veg Feasts</h3>
+            <p data-i18n="srv2Desc">
+              Separate, careful preparation for traditional vegetarian virundhu as well as
+              custom non-vegetarian function menus.
             </p>
           </article>
 
-          <article class="highlight-item">
-            <span class="highlight-index" aria-hidden="true">03</span>
-            <h3>Interactive reviews</h3>
-            <p>
-              Visitors can pick a star rating, post a short note, filter by score, and mark
-              entries helpful. New reviews persist in local storage.
+          <article class="pillar-item">
+            <span class="pillar-num" aria-hidden="true">03</span>
+            <h3 data-i18n="srv3Title">Full Catering Service</h3>
+            <p data-i18n="srv3Desc">
+              Trained, polite serving staff managing banana leaf setup, hot refills, hall
+              cleanliness, and smooth guest flow.
+            </p>
+          </article>
+
+          <article class="pillar-item">
+            <span class="pillar-num" aria-hidden="true">04</span>
+            <h3 data-i18n="srv4Title">Family Functions</h3>
+            <p data-i18n="srv4Desc">
+              Flexible cooking packages for engagements, housewarmings, naming ceremonies,
+              birthdays, and home gatherings.
             </p>
           </article>
         </div>
-      </div>
-    </section>
 
-    <!-- Detail Split Section -->
-    <section class="details" id="materials" aria-labelledby="details-heading">
-      <div class="container details-grid">
-        <figure class="details-media">
+        <!-- Service Hall Visual Strip -->
+        <figure class="service-banner">
           <img
-            src="assets/studio-detail.jpg"
-            alt="Overhead view of cream cotton paper swatches, terracotta cloth, olive card, brushed metal ruler, and charcoal pencil on travertine stone"
+            src="assets/catering-service-hall.jpg"
+            alt="Traditional South Indian wedding dining hall with fresh banana leaves and attentive catering staff serving guests"
             width="1280"
             height="720"
             loading="lazy"
           />
+          <figcaption data-i18n="serviceBannerCaption">
+            Respectful, timely banana leaf dining service · அமைதியான, சுத்தமான கேட்டரிங் சர்வீஸ்
+          </figcaption>
         </figure>
+      </div>
+    </section>
 
-        <div class="details-copy">
-          <p class="eyebrow">Material &amp; craft</p>
-          <h2 id="details-heading">Thoughtful defaults you can swap in minutes.</h2>
-          <p>
-            Every color, font scale, and spacing token lives at the top of
-            <code>styles.css</code>. Replace the sample imagery, update the copy in
-            <code>index.html</code>, and you have a ready-to-share site for a product,
-            portfolio, or small project.
+    <!-- Interactive Menu Showcase -->
+    <section class="menus-section" id="menus" aria-labelledby="menus-heading">
+      <div class="container">
+        <div class="section-intro section-intro-split">
+          <div>
+            <p class="eyebrow" data-i18n="menusEyebrow">Function Menus · உணவுப் பட்டியல்</p>
+            <h2 id="menus-heading" data-i18n="menusTitle">Explore our meal menus</h2>
+          </div>
+          <p class="section-note" data-i18n="menusNote">
+            Explore our core breakfast, lunch, and dinner menus. Veg and non-veg dishes can
+            be customized for your function and guest count.
           </p>
+        </div>
 
-          <ul class="detail-list">
-            <li>Responsive layout tuned for phones, tablets, and desktops</li>
-            <li>Keyboard-accessible star rating selector and clear focus states</li>
-            <li>Clean, zero-dependency codebase under 3 files plus two photos</li>
-          </ul>
+        <div class="menu-tabs" id="menu-tabs" role="tablist" aria-label="Meal time menus">
+          <!-- Populated dynamically from data.js -->
+        </div>
+
+        <div class="menu-panel" id="menu-panel" role="tabpanel" aria-live="polite">
+          <!-- Populated dynamically from data.js -->
+        </div>
+
+        <!-- Signature Dish Highlights -->
+        <div class="dishes-block">
+          <div class="dishes-header">
+            <h3 data-i18n="dishesTitle">Signature food showcase</h3>
+            <p data-i18n="dishesSub">Popular dishes served at weddings &amp; receptions</p>
+          </div>
+          <div class="dishes-grid" id="dishes-grid">
+            <!-- Populated dynamically from data.js -->
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Reviews Section -->
+    <!-- Menu Posters & Photo Gallery -->
+    <section class="gallery-section" id="gallery" aria-labelledby="gallery-heading">
+      <div class="container">
+        <div class="section-intro section-intro-split">
+          <div>
+            <p class="eyebrow" data-i18n="galleryEyebrow">Menu Posters · அச்சிடப்பட்ட மெனு</p>
+            <h2 id="gallery-heading" data-i18n="galleryTitle">Our original menu cards</h2>
+          </div>
+          <p class="section-note" data-i18n="galleryNote">
+            Tap or click any menu poster to zoom in and view the full Tamil item list.
+          </p>
+        </div>
+
+        <div class="posters-grid" id="posters-grid">
+          <!-- Populated dynamically from data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Food & Service Reviews Section -->
     <section class="reviews-section" id="reviews" aria-labelledby="reviews-heading">
       <div class="container">
         <div class="section-intro section-intro-split">
           <div>
-            <p class="eyebrow">Simple reviews</p>
-            <h2 id="reviews-heading">What visitors are saying</h2>
+            <p class="eyebrow" data-i18n="reviewsEyebrow">Guest Feedback · வாடிக்கையாளர் கருத்துகள்</p>
+            <h2 id="reviews-heading" data-i18n="reviewsTitle">Food &amp; Service Reviews</h2>
           </div>
-          <p class="section-note">
-            Reviews added here are saved locally in your browser so you can test the full
-            flow offline or on static hosting.
+          <p class="section-note" data-i18n="reviewsNote">
+            Every guest rates <strong>Food Taste</strong> and <strong>Catering Service</strong>
+            separately. New reviews save in your browser until you connect a backend.
           </p>
         </div>
 
-        <div class="reviews-layout">
-          <!-- Left Column: Summary + Form -->
-          <div class="reviews-sidebar">
-            <div class="summary-panel" aria-label="Rating breakdown">
-              <div class="summary-score">
-                <span class="summary-number" id="avg-rating">4.8</span>
-                <div>
-                  <div class="stars-display" id="avg-stars" aria-hidden="true"></div>
-                  <p class="summary-caption" id="total-reviews-label">Based on 4 reviews</p>
-                </div>
-              </div>
-
-              <div class="distribution" id="rating-distribution" aria-label="Stars distribution">
-                <!-- Populated by JS -->
+        <!-- Dual Rating Summary Strip -->
+        <div class="dual-summary" aria-label="Food and Service rating breakdown">
+          <div class="score-card score-card-food">
+            <div class="score-card-head">
+              <span class="score-badge score-badge-food" data-i18n="foodScoreLabel">Food Reviews</span>
+              <span class="score-count" id="food-review-count">4 reviews</span>
+            </div>
+            <div class="score-main">
+              <span class="score-big" id="avg-food-rating">4.8</span>
+              <div>
+                <div class="stars-display" id="avg-food-stars" aria-hidden="true"></div>
+                <p class="score-caption" data-i18n="foodScoreCaption">Taste, freshness &amp; quality</p>
               </div>
             </div>
+            <div class="mini-dist" id="food-distribution"></div>
+          </div>
 
+          <div class="score-card score-card-service">
+            <div class="score-card-head">
+              <span class="score-badge score-badge-service" data-i18n="serviceScoreLabel">Service Reviews</span>
+              <span class="score-count" id="service-review-count">4 reviews</span>
+            </div>
+            <div class="score-main">
+              <span class="score-big" id="avg-service-rating">4.8</span>
+              <div>
+                <div class="stars-display" id="avg-service-stars" aria-hidden="true"></div>
+                <p class="score-caption" data-i18n="serviceScoreCaption">Timeliness, hygiene &amp; serving team</p>
+              </div>
+            </div>
+            <div class="mini-dist" id="service-distribution"></div>
+          </div>
+        </div>
+
+        <div class="reviews-layout">
+          <!-- Write a Dual Review Form -->
+          <div class="reviews-sidebar">
             <form class="review-form" id="write-review" novalidate>
-              <h3>Write a review</h3>
-              <p class="form-hint">Share a quick thought and choose a rating from 1 to 5 stars.</p>
+              <h3 data-i18n="formTitle">Share your review</h3>
+              <p class="form-hint" data-i18n="formHint">
+                Rate both our food and our catering service from 1 to 5 stars.
+              </p>
 
+              <!-- Food Rating Picker -->
               <div class="field">
-                <label class="field-label" id="rating-label">Your rating <span aria-hidden="true">*</span></label>
-                <div
-                  class="star-picker"
-                  id="star-picker"
-                  role="radiogroup"
-                  aria-labelledby="rating-label"
-                  aria-required="true"
-                >
-                  <!-- Interactive buttons populated via HTML for instant accessibility -->
-                  <button type="button" class="star-btn" role="radio" aria-checked="false" aria-label="1 star" data-value="1">
-                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.92 5.91 6.53.95-4.72 4.6 1.11 6.5L12 17.38l-5.84 3.08 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/></svg>
-                  </button>
-                  <button type="button" class="star-btn" role="radio" aria-checked="false" aria-label="2 stars" data-value="2">
-                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.92 5.91 6.53.95-4.72 4.6 1.11 6.5L12 17.38l-5.84 3.08 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/></svg>
-                  </button>
-                  <button type="button" class="star-btn" role="radio" aria-checked="false" aria-label="3 stars" data-value="3">
-                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.92 5.91 6.53.95-4.72 4.6 1.11 6.5L12 17.38l-5.84 3.08 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/></svg>
-                  </button>
-                  <button type="button" class="star-btn" role="radio" aria-checked="false" aria-label="4 stars" data-value="4">
-                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.92 5.91 6.53.95-4.72 4.6 1.11 6.5L12 17.38l-5.84 3.08 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/></svg>
-                  </button>
-                  <button type="button" class="star-btn" role="radio" aria-checked="false" aria-label="5 stars" data-value="5">
-                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.92 5.91 6.53.95-4.72 4.6 1.11 6.5L12 17.38l-5.84 3.08 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/></svg>
-                  </button>
-                  <span class="star-picker-text" id="rating-text">Select a score</span>
+                <label class="field-label" id="food-rating-label">
+                  <span data-i18n="fieldFoodRating">Food taste rating</span> <span class="req" aria-hidden="true">*</span>
+                </label>
+                <div class="star-picker star-picker-food" id="food-star-picker" role="radiogroup" aria-labelledby="food-rating-label" aria-required="true">
+                  <button type="button" class="star-btn" role="radio" aria-checked="false" aria-label="Food 1 star" data-group="food" data-value="1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.92 5.91 6.53.95-4.72 4.6 1.11 6.5L12 17.38l-5.84 3.08 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/></svg></button>
+                  <button type="button" class="star-btn" role="radio" aria-checked="false" aria-label="Food 2 stars" data-group="food" data-value="2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.92 5.91 6.53.95-4.72 4.6 1.11 6.5L12 17.38l-5.84 3.08 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/></svg></button>
+                  <button type="button" class="star-btn" role="radio" aria-checked="false" aria-label="Food 3 stars" data-group="food" data-value="3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.92 5.91 6.53.95-4.72 4.6 1.11 6.5L12 17.38l-5.84 3.08 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/></svg></button>
+                  <button type="button" class="star-btn" role="radio" aria-checked="false" aria-label="Food 4 stars" data-group="food" data-value="4"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.92 5.91 6.53.95-4.72 4.6 1.11 6.5L12 17.38l-5.84 3.08 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/></svg></button>
+                  <button type="button" class="star-btn" role="radio" aria-checked="false" aria-label="Food 5 stars" data-group="food" data-value="5"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.92 5.91 6.53.95-4.72 4.6 1.11 6.5L12 17.38l-5.84 3.08 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/></svg></button>
+                  <span class="star-picker-text" id="food-rating-text">Select</span>
                 </div>
-                <p class="field-error" id="rating-error" role="alert" hidden></p>
+                <p class="field-error" id="food-rating-error" role="alert" hidden></p>
+              </div>
+
+              <!-- Service Rating Picker -->
+              <div class="field">
+                <label class="field-label" id="service-rating-label">
+                  <span data-i18n="fieldServiceRating">Service &amp; team rating</span> <span class="req" aria-hidden="true">*</span>
+                </label>
+                <div class="star-picker star-picker-service" id="service-star-picker" role="radiogroup" aria-labelledby="service-rating-label" aria-required="true">
+                  <button type="button" class="star-btn" role="radio" aria-checked="false" aria-label="Service 1 star" data-group="service" data-value="1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.92 5.91 6.53.95-4.72 4.6 1.11 6.5L12 17.38l-5.84 3.08 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/></svg></button>
+                  <button type="button" class="star-btn" role="radio" aria-checked="false" aria-label="Service 2 stars" data-group="service" data-value="2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.92 5.91 6.53.95-4.72 4.6 1.11 6.5L12 17.38l-5.84 3.08 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/></svg></button>
+                  <button type="button" class="star-btn" role="radio" aria-checked="false" aria-label="Service 3 stars" data-group="service" data-value="3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.92 5.91 6.53.95-4.72 4.6 1.11 6.5L12 17.38l-5.84 3.08 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/></svg></button>
+                  <button type="button" class="star-btn" role="radio" aria-checked="false" aria-label="Service 4 stars" data-group="service" data-value="4"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.92 5.91 6.53.95-4.72 4.6 1.11 6.5L12 17.38l-5.84 3.08 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/></svg></button>
+                  <button type="button" class="star-btn" role="radio" aria-checked="false" aria-label="Service 5 stars" data-group="service" data-value="5"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.92 5.91 6.53.95-4.72 4.6 1.11 6.5L12 17.38l-5.84 3.08 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/></svg></button>
+                  <span class="star-picker-text" id="service-rating-text">Select</span>
+                </div>
+                <p class="field-error" id="service-rating-error" role="alert" hidden></p>
               </div>
 
               <div class="field">
-                <label class="field-label" for="reviewer-name">Your name <span aria-hidden="true">*</span></label>
-                <input
-                  id="reviewer-name"
-                  name="name"
-                  type="text"
-                  maxlength="50"
-                  placeholder="e.g. Priya Nair"
-                  autocomplete="name"
-                  required
-                />
+                <label class="field-label" for="reviewer-name"><span data-i18n="fieldName">Your name</span> <span class="req" aria-hidden="true">*</span></label>
+                <input id="reviewer-name" type="text" maxlength="50" placeholder="e.g. Karthik" autocomplete="name" required />
                 <p class="field-error" id="name-error" role="alert" hidden></p>
               </div>
 
               <div class="field">
-                <label class="field-label" for="review-title">Short title <span class="optional">(optional)</span></label>
-                <input
-                  id="review-title"
-                  name="title"
-                  type="text"
-                  maxlength="70"
-                  placeholder="Summarize your impression"
-                />
+                <label class="field-label" for="event-type" data-i18n="fieldEvent">Function type</label>
+                <select id="event-type">
+                  <option value="Marriage / Wedding">Marriage / Wedding</option>
+                  <option value="Reception">Reception</option>
+                  <option value="Engagement">Engagement</option>
+                  <option value="Housewarming">Housewarming</option>
+                  <option value="Birthday / Function">Birthday / Function</option>
+                </select>
               </div>
 
               <div class="field">
-                <label class="field-label" for="review-comment">Your review <span aria-hidden="true">*</span></label>
-                <textarea
-                  id="review-comment"
-                  name="comment"
-                  rows="4"
-                  maxlength="500"
-                  placeholder="What did you like, or what could be better?"
-                  required
-                ></textarea>
-                <div class="field-meta">
-                  <p class="field-error" id="comment-error" role="alert" hidden></p>
-                  <span class="char-count" id="char-count">0 / 500</span>
-                </div>
+                <label class="field-label" for="review-title"><span data-i18n="fieldTitle">Short title</span> <span class="optional">(optional)</span></label>
+                <input id="review-title" type="text" maxlength="75" placeholder="e.g. Loved the biryani and leaf service" />
               </div>
 
-              <button class="btn btn-primary btn-full" id="submit-review-btn" type="submit">
-                Post review
+              <div class="field">
+                <label class="field-label" for="food-comment"><span data-i18n="fieldFoodComment">Food review</span> <span class="req" aria-hidden="true">*</span></label>
+                <textarea id="food-comment" rows="3" maxlength="400" placeholder="How was the taste, dishes, freshness, and spice?" required></textarea>
+                <p class="field-error" id="food-comment-error" role="alert" hidden></p>
+              </div>
+
+              <div class="field">
+                <label class="field-label" for="service-comment"><span data-i18n="fieldServiceComment">Service review</span> <span class="req" aria-hidden="true">*</span></label>
+                <textarea id="service-comment" rows="3" maxlength="400" placeholder="How was the timing, banana leaf service, cleanliness, and staff?" required></textarea>
+                <p class="field-error" id="service-comment-error" role="alert" hidden></p>
+              </div>
+
+              <button class="btn btn-primary btn-full" id="submit-review-btn" type="submit" data-i18n="btnSubmitReview">
+                Post Food &amp; Service Review
               </button>
             </form>
           </div>
 
-          <!-- Right Column: Filter Bar + Review List -->
+          <!-- Feed & Dual Filters -->
           <div class="reviews-feed">
             <div class="feed-controls">
-              <div class="filter-group" role="tablist" aria-label="Filter reviews by rating">
-                <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All</button>
-                <button type="button" class="filter-btn" data-filter="5" role="tab" aria-selected="false">5 stars</button>
-                <button type="button" class="filter-btn" data-filter="4" role="tab" aria-selected="false">4 stars</button>
-                <button type="button" class="filter-btn" data-filter="low" role="tab" aria-selected="false">3 &amp; under</button>
+              <div class="filter-group" role="tablist" aria-label="Filter review view">
+                <button type="button" class="filter-btn is-active" data-view="all" role="tab" aria-selected="true" data-i18n="tabAllReviews">All (Food &amp; Service)</button>
+                <button type="button" class="filter-btn" data-view="food" role="tab" aria-selected="false" data-i18n="tabFoodOnly">Food Only</button>
+                <button type="button" class="filter-btn" data-view="service" role="tab" aria-selected="false" data-i18n="tabServiceOnly">Service Only</button>
               </div>
 
               <div class="sort-wrap">
                 <label class="sr-only" for="sort-reviews">Sort reviews</label>
                 <select id="sort-reviews">
                   <option value="newest">Newest first</option>
-                  <option value="highest">Highest rated</option>
-                  <option value="lowest">Lowest rated</option>
+                  <option value="food-high">Highest Food rating</option>
+                  <option value="service-high">Highest Service rating</option>
                   <option value="helpful">Most helpful</option>
                 </select>
               </div>
             </div>
 
             <div class="review-list" id="review-list" aria-live="polite">
-              <!-- Populated by JS -->
+              <!-- Populated dynamically by app.js -->
             </div>
 
             <div class="feed-footer">
-              <button type="button" class="text-link" id="reset-reviews-btn">
+              <button type="button" class="text-link" id="reset-reviews-btn" data-i18n="btnResetDemo">
                 Restore sample reviews
               </button>
             </div>
@@ -316,30 +441,118 @@
         </div>
       </div>
     </section>
+
+    <!-- Contact & WhatsApp Booking Inquiry -->
+    <section class="contact-section" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact-grid">
+        <div class="contact-copy">
+          <p class="eyebrow" data-i18n="contactEyebrow">Bookings &amp; Enquiries · முன்பதிவு</p>
+          <h2 id="contact-heading" data-i18n="contactTitle">Plan your next wedding or family function</h2>
+          <p data-i18n="contactLead">
+            Call G. Madhavan directly or send your event details on WhatsApp to discuss menus,
+            guest counts, Veg/Non-Veg options, and dates.
+          </p>
+
+          <div class="contact-cards">
+            <a class="contact-card" href="tel:9750177379">
+              <span class="contact-label" data-i18n="primaryPhoneLabel">Primary Mobile</span>
+              <strong>+91 97501 77379</strong>
+            </a>
+            <a class="contact-card" href="tel:8608231339">
+              <span class="contact-label" data-i18n="secondaryPhoneLabel">Alternate Mobile</span>
+              <strong>+91 86082 31339</strong>
+            </a>
+            <div class="contact-card">
+              <span class="contact-label" data-i18n="locationCardLabel">Location</span>
+              <strong data-i18n="locationCardValue">Dindigul, Tamil Nadu</strong>
+            </div>
+          </div>
+        </div>
+
+        <form class="booking-form" id="booking-form">
+          <h3 data-i18n="bookingTitle">Quick WhatsApp Enquiry</h3>
+          <p class="form-hint" data-i18n="bookingHint">
+            Fill in your event details to open a ready-to-send WhatsApp message.
+          </p>
+
+          <div class="field-row-2">
+            <div class="field">
+              <label class="field-label" for="inq-name" data-i18n="inqName">Your name</label>
+              <input id="inq-name" type="text" placeholder="Full name" required />
+            </div>
+            <div class="field">
+              <label class="field-label" for="inq-date" data-i18n="inqDate">Function date</label>
+              <input id="inq-date" type="date" />
+            </div>
+          </div>
+
+          <div class="field-row-2">
+            <div class="field">
+              <label class="field-label" for="inq-event" data-i18n="inqEvent">Event type</label>
+              <select id="inq-event">
+                <option value="Marriage / Wedding">Marriage / Wedding</option>
+                <option value="Reception">Reception</option>
+                <option value="Engagement">Engagement</option>
+                <option value="Housewarming">Housewarming</option>
+                <option value="Other Family Function">Other Family Function</option>
+              </select>
+            </div>
+            <div class="field">
+              <label class="field-label" for="inq-guests" data-i18n="inqGuests">Approx. guests</label>
+              <input id="inq-guests" type="number" min="25" max="10000" step="25" placeholder="e.g. 500" />
+            </div>
+          </div>
+
+          <div class="field">
+            <label class="field-label" for="inq-pref" data-i18n="inqPref">Food preference</label>
+            <select id="inq-pref">
+              <option value="Vegetarian (சைவம்)">Vegetarian (சைவம்)</option>
+              <option value="Non-Vegetarian (அசைவம்)">Non-Vegetarian (அசைவம்)</option>
+              <option value="Both Veg & Non-Veg">Both Veg &amp; Non-Veg</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label class="field-label" for="inq-notes" data-i18n="inqNotes">Notes / Meal times</label>
+            <textarea id="inq-notes" rows="2" placeholder="e.g. Morning tiffin + afternoon banana leaf lunch"></textarea>
+          </div>
+
+          <button class="btn btn-leaf btn-full" type="submit" data-i18n="btnSendWhatsapp">
+            Send Enquiry on WhatsApp
+          </button>
+        </form>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div class="footer-brand">
-        <a class="brand" href="#top">
-          <span class="brand-mark" aria-hidden="true">CD</span>
-          <span class="brand-name">Studio</span>
-        </a>
-        <p>Lightweight frontend-only showcase with simple browser-stored reviews.</p>
+      <div>
+        <p class="footer-title">G. Madhavan Catering · Dindigul</p>
+        <p class="footer-sub">ஸ்ரீ அய்யனார் துணை | சைவம், அசைவம் &amp; கேட்டரிங் சர்வீஸ்</p>
       </div>
-
       <div class="footer-links">
-        <a href="#overview">Overview</a>
-        <a href="#materials">Details</a>
-        <a href="#reviews">Reviews</a>
+        <a href="#menus" data-i18n="navMenus">Menus</a>
+        <a href="#services" data-i18n="navServices">Services</a>
+        <a href="#gallery" data-i18n="navGallery">Gallery</a>
+        <a href="#reviews" data-i18n="navReviews">Reviews</a>
       </div>
-
-      <p class="footer-meta">&copy; <span id="footer-year">2026</span> santhanamanikandan/CD</p>
+      <p class="footer-meta">&copy; <span id="footer-year">2026</span> G. Madhavan Catering</p>
     </div>
   </footer>
 
+  <!-- Lightbox Modal for Posters & Food Photos -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview" hidden>
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close preview">&times;</button>
+    <figure class="lightbox-content">
+      <img id="lightbox-img" src="" alt="" />
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+  </div>
+
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
+  <script src="data.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

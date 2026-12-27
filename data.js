@@ -1,0 +1,252 @@
+/* ==========================================================================
+   G. Madhavan Catering — Editable Data File (Base Template)
+   Update this single file anytime to add full menus, photos, prices,
+   phone numbers, or real customer food & service reviews.
+   ========================================================================== */
+
+window.CATERING_DATA = {
+  business: {
+    blessingTa: "ஸ்ரீ அய்யனார் துணை  |  ஸ்ரீ அருள்மிகு பட்டமுடையார் சாஸ்தா துணை",
+    blessingEn: "Sri Ayyanar Thunai  ·  Sri Arulmigu Pattamudaiyar Sastha Thunai",
+    brandName: "G. Madhavan Catering",
+    brandNameTa: "G. மாதவன் கேட்டரிங்",
+    chefName: "G. Madhavan",
+    chefNameTa: "G. மாதவன்",
+    chefRole: "Cooking Master & Founder",
+    chefRoleTa: "சமையல் மாஸ்டர்",
+    location: "Dindigul, Tamil Nadu",
+    locationTa: "திண்டுக்கல், தமிழ்நாடு",
+    phones: ["9750177379", "8608231339"],
+    whatsappNumber: "919750177379",
+    chefPhoto: "assets/chef-madhavan.jpg",
+    heroPhoto: "assets/wedding-feast-hero.jpg",
+    servicePhoto: "assets/catering-service-hall.jpg",
+  },
+
+  /* Menus transcribed directly from your 3 uploaded menu posters */
+  menus: {
+    morning: {
+      id: "morning",
+      labelEn: "Morning Tiffin",
+      labelTa: "காலை உணவு",
+      subtitleEn: "Muhurtham breakfast & morning function spread",
+      subtitleTa: "முகூர்த்தம் மற்றும் காலை விசேஷ சிற்றுண்டி விருந்து",
+      tag: "Veg",
+      image: "assets/breakfast-tiffin-spread.jpg",
+      items: [
+        { en: "Wheat Halwa", ta: "கோதுமை அல்வா", cat: "Sweet" },
+        { en: "Soft Idli", ta: "இட்லி", cat: "Tiffin" },
+        { en: "Onion Uthappam", ta: "வெங்காய ஊத்தாப்பம்", cat: "Tiffin" },
+        { en: "Idiyappam", ta: "இடியாப்பம்", cat: "Tiffin" },
+        { en: "Ghee Pongal", ta: "நெய் பொங்கல்", cat: "Tiffin" },
+        { en: "Mushroom Biryani", ta: "காளான் பிரியாணி", cat: "Rice" },
+        { en: "Veg / Mushroom Kurma", ta: "வெஜ் / காளான் குருமா", cat: "Side" },
+        { en: "Onion Raita", ta: "தயிர் வெங்காயம்", cat: "Side" },
+        { en: "Coconut Chutney", ta: "தேங்காய்ச் சட்னி", cat: "Side" },
+        { en: "Kara / Tomato Chutney", ta: "காரச் சட்னி / தக்காளி சட்னி", cat: "Side" },
+        { en: "Sambar", ta: "சாம்பார்", cat: "Side" },
+        { en: "Medhu Vadai", ta: "உளுந்த வடை / மெதுவடை", cat: "Snack" },
+        { en: "Filter Coffee", ta: "காஃபி", cat: "Drink" },
+        { en: "Kadalai Mittai", ta: "கடலை மிட்டாய்", cat: "Sweet" },
+      ],
+    },
+    afternoon: {
+      id: "afternoon",
+      labelEn: "Afternoon Leaf Feast",
+      labelTa: "மதிய விருந்து",
+      subtitleEn: "Traditional banana leaf kalyana virundhu lunch",
+      subtitleTa: "பாரம்பரிய வாழை இலை கல்யாண மதிய விருந்து",
+      tag: "Veg",
+      image: "assets/wedding-feast-hero.jpg",
+      items: [
+        { en: "Steamed Rice", ta: "சாதம்", cat: "Main" },
+        { en: "Sambar", ta: "சாம்பார்", cat: "Main" },
+        { en: "Pepper Rasam", ta: "மிளகு ரசம்", cat: "Main" },
+        { en: "Cabbage & Beans Poriyal", ta: "கோஸ், பீன்ஸ் பொரியல்", cat: "Side" },
+        { en: "Yam Roast", ta: "சேனைக்கிழங்கு வறுவல்", cat: "Side" },
+        { en: "Buttermilk", ta: "மோர்", cat: "Side" },
+        { en: "Crispy Appalam", ta: "அப்பளம்", cat: "Side" },
+        { en: "Payasam", ta: "பாயாசம்", cat: "Sweet" },
+      ],
+    },
+    evening: {
+      id: "evening",
+      labelEn: "Evening Dinner",
+      labelTa: "இரவு உணவு",
+      subtitleEn: "Marriage reception & evening function menu",
+      subtitleTa: "வரவேற்பு மற்றும் இரவு விசேஷ உணவு வகைகள்",
+      tag: "Veg",
+      image: "assets/dish-mushroom-biryani.jpg",
+      items: [
+        { en: "Fruit Kesari", ta: "புரூட் கேசரி", cat: "Sweet" },
+        { en: "Soft Idli", ta: "இட்லி", cat: "Tiffin" },
+        { en: "Podi Uthappam", ta: "பொடி ஊத்தாப்பம்", cat: "Tiffin" },
+        { en: "Chilli Parotta", ta: "சில்லி பரோட்டா", cat: "Special" },
+        { en: "Veg Pulao", ta: "வெஜ் புலாவ்", cat: "Rice" },
+        { en: "Paneer Butter Masala", ta: "பன்னீர் பட்டர் மசாலா", cat: "Gravy" },
+        { en: "Veg Kurma", ta: "வெஜ் குருமா", cat: "Gravy" },
+        { en: "Onion Raita", ta: "தயிர் வெங்காயம்", cat: "Side" },
+        { en: "Coconut Chutney", ta: "தேங்காய்ச் சட்னி", cat: "Side" },
+        { en: "Kara / Tomato Chutney", ta: "காரச் சட்னி / தக்காளி சட்னி", cat: "Side" },
+        { en: "Onion Bonda", ta: "வெங்காய போண்டா", cat: "Snack" },
+        { en: "Sambar", ta: "சாம்பார்", cat: "Side" },
+        { en: "Badam Milk", ta: "பாதாம் பால்", cat: "Drink" },
+      ],
+    },
+    specials: {
+      id: "specials",
+      labelEn: "Veg & Non-Veg Custom",
+      labelTa: "சைவம் & அசைவம்",
+      subtitleEn: "Custom function packages — send your full list to update",
+      subtitleTa: "உங்கள் இல்ல விசேஷங்களுக்கான சைவம் & அசைவம் விருப்ப மெனு",
+      tag: "Custom",
+      image: "assets/catering-service-hall.jpg",
+      items: [
+        { en: "Marriage Complete Package", ta: "திருமண முழு கேட்டரிங் தொகுப்பு", cat: "Package" },
+        { en: "Veg Biryani & Gravy Specials", ta: "வெஜ் பிரியாணி & குருமா வகைகள்", cat: "Veg" },
+        { en: "Non-Veg Feast Cooking", ta: "அசைவ விசேஷ விருந்து சமையல்", cat: "Non-Veg" },
+        { en: "Banana Leaf Dining Service", ta: "வாழை இலை கேட்டரிங் சர்வீஸ்", cat: "Service" },
+        { en: "Engagement & Reception Menu", ta: "நிச்சயதார்த்தம் & வரவேற்பு மெனு", cat: "Package" },
+        { en: "Housewarming & Family Functions", ta: "கிரகப்பிரவேசம் & குடும்ப விழாக்கள்", cat: "Package" },
+      ],
+    },
+  },
+
+  /* Signature food gallery */
+  featuredDishes: [
+    {
+      titleEn: "Banana Leaf Kalyana Virundhu",
+      titleTa: "வாழை இலை கல்யாண விருந்து",
+      descEn: "Rice, sambar, pepper rasam, poriyal, yam roast, payasam & appalam.",
+      descTa: "சாதம், சாம்பார், மிளகு ரசம், பொரியல், வறுவல், பாயாசம் & அப்பளம்.",
+      image: "assets/wedding-feast-hero.jpg",
+      category: "Afternoon Feast",
+    },
+    {
+      titleEn: "Morning Tiffin Spread",
+      titleTa: "காலை டிபன் விருந்து",
+      descEn: "Fluffy idli, crispy medhu vadai, ghee pongal, wheat halwa & filter coffee.",
+      descTa: "இட்லி, மெதுவடை, நெய் பொங்கல், கோதுமை அல்வா & காஃபி.",
+      image: "assets/breakfast-tiffin-spread.jpg",
+      category: "Morning Tiffin",
+    },
+    {
+      titleEn: "Mushroom Biryani",
+      titleTa: "காளான் பிரியாணி",
+      descEn: "Aromatic spiced rice layered with sautéed mushrooms and herbs.",
+      descTa: "மசாலா மற்றும் சுவையான காளான் சேர்த்த நறுமண பிரியாணி.",
+      image: "assets/dish-mushroom-biryani.jpg",
+      category: "Signature Rice",
+    },
+    {
+      titleEn: "Podi Uthappam",
+      titleTa: "பொடி ஊத்தாப்பம்",
+      descEn: "Soft griddle uthappam topped with roasted spice podi and chutneys.",
+      descTa: "சுடச்சுட பொடி ஊத்தாப்பம் மற்றும் தேங்காய், கார சட்னி.",
+      image: "assets/dish-podi-uthappam.jpg",
+      category: "Live Tiffin",
+    },
+    {
+      titleEn: "Veg Pulao",
+      titleTa: "வெஜ் புலாவ்",
+      descEn: "Fragrant basmati rice with garden vegetables, cashews, and whole spices.",
+      descTa: "காய்கறி, முந்திரி மற்றும் நறுமண மசாலா வெஜ் புலாவ்.",
+      image: "assets/dish-veg-pulao.jpg",
+      category: "Reception Menu",
+    },
+    {
+      titleEn: "Paneer Butter Masala",
+      titleTa: "பன்னீர் பட்டர் மசாலா",
+      descEn: "Creamy tomato-cashew gravy paired with soft paneer cubes.",
+      descTa: "பன்னீர் துண்டுகளுடன் சுவையான பட்டர் மசாலா கிரேவி.",
+      image: "assets/dish-paneer-masala.jpg",
+      category: "Dinner Gravy",
+    },
+  ],
+
+  /* Uploaded menu posters — click to zoom in lightbox */
+  posters: [
+    {
+      titleEn: "Dinner & Morning Menu Poster",
+      titleTa: "இரவு & காலை உணவு பட்டியல்",
+      image: "assets/poster-menu-1.jpg",
+      alt: "Red and cream Tamil catering menu poster for G. Madhavan listing dinner and breakfast items",
+    },
+    {
+      titleEn: "Morning, Afternoon & Dinner Poster",
+      titleTa: "காலை, மதியம் & இரவு விருந்து பட்டியல்",
+      image: "assets/poster-menu-3.jpg",
+      alt: "Dark brown and gold Tamil marriage catering menu poster for G. Madhavan showing dinner, breakfast, and lunch menus",
+    },
+    {
+      titleEn: "Function Tiffin Menu Poster",
+      titleTa: "விசேஷ டிபன் மெனு பட்டியல்",
+      image: "assets/poster-menu-2.jpg",
+      alt: "Traditional yellow Tamil catering menu poster listing fruit kesari, idli, podi uthappam, veg biryani, bonda, and coffee",
+    },
+  ],
+
+  /* Sample dual reviews (Food + Service) — replace with real reviews anytime */
+  defaultReviews: [
+    {
+      id: "demo-1",
+      name: "Senthil Kumar",
+      eventType: "Marriage / Wedding",
+      title: "Guests praised both the biryani and leaf service",
+      foodRating: 5,
+      serviceRating: 5,
+      foodComment:
+        "Mushroom biryani, paneer butter masala, and hot podi uthappam were outstanding. Every dish tasted fresh and homestyle across both dinner and morning muhurtham.",
+      serviceComment:
+        "The team arrived well ahead of time, laid fresh banana leaves cleanly, and kept refilling items politely for over 600 guests with zero rush.",
+      createdAt: "2026-12-18T11:20:00.000Z",
+      helpful: 9,
+      isDemo: true,
+    },
+    {
+      id: "demo-2",
+      name: "Lakshmi Narayanan",
+      eventType: "Reception",
+      title: "Authentic Dindigul taste with punctual service",
+      foodRating: 5,
+      serviceRating: 5,
+      foodComment:
+        "Wheat halwa, ghee pongal, and the banana leaf sambar-rasam combo reminded everyone of traditional family weddings. Filter coffee was served steaming hot.",
+      serviceComment:
+        "G. Madhavan personally supervised the serving line. Tables stayed neat, elders were cared for first, and cleanup after dining was smooth.",
+      createdAt: "2026-12-12T16:45:00.000Z",
+      helpful: 6,
+      isDemo: true,
+    },
+    {
+      id: "demo-3",
+      name: "Praveen Raj",
+      eventType: "Housewarming",
+      title: "Great veg pulao and neat coordination",
+      foodRating: 5,
+      serviceRating: 4,
+      foodComment:
+        "Chilli parotta, veg pulao, and fruit kesari disappeared quickly! Spice level was well balanced so both kids and elders enjoyed the meal.",
+      serviceComment:
+        "Friendly and respectful serving boys. Peak batch got slightly busy for 10 minutes, but the team caught up quickly and handled it gracefully.",
+      createdAt: "2026-12-05T09:10:00.000Z",
+      helpful: 4,
+      isDemo: true,
+    },
+    {
+      id: "demo-4",
+      name: "Deepa Murugan",
+      eventType: "Engagement",
+      title: "Dependable catering for family functions",
+      foodRating: 4,
+      serviceRating: 5,
+      foodComment:
+        "Soft idlis, onion bonda, and both chutneys stayed warm throughout the morning. Payasam sweetness was just right.",
+      serviceComment:
+        "Transparent planning over phone, clean utensils, and calm coordination from welcome drink until the last leaf was cleared.",
+      createdAt: "2026-11-28T13:30:00.000Z",
+      helpful: 5,
+      isDemo: true,
+    },
+  ],
+};
